@@ -7,6 +7,7 @@
 [![League Win Rate](https://img.shields.io/badge/League_Win_Rate-70%25_vs_Top_Traders-brightgreen)](#4-benchmark-results)
 
 **Kaggle Competition:** [Kaggriculture](https://www.kaggle.com/competitions/kaggriculture)  
+**Author:** **Ayush Shukla** · 📧 [ayushshuklaivyleague@gmail.com](mailto:ayushshuklaivyleague@gmail.com) | 🆔 **ORCID:** [0009-0003-8207-4226](https://orcid.org/0009-0003-8207-4226)  
 Autonomous tactical farming agent, dynamic liquidity arbitrage, and tournament evaluation framework built for the Kaggle Kaggriculture $50,000 AI Simulation Challenge.
 
 ---
