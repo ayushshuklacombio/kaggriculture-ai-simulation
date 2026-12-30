@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Kaggriculture: Tactical Planner and Economic Market Simulation"
+message: "If you use this codebase or tournament suite, please cite this repository and retain Apache-2.0 upstream attributions."
+type: software
+authors:
+  - family-names: Shukla
+    given-names: Ayush
+    email: ayushshuklaivyleague@gmail.com
+    orcid: "https://orcid.org/0009-0003-8207-4226"
+repository-code: "https://github.com/ayushshuklacombio/kaggriculture-ai-simulation"
+url: "https://github.com/ayushshuklacombio/kaggriculture-ai-simulation"
+license: Apache-2.0
+date-released: "2026-11-22"
+keywords:
+  - multi-agent-simulation
+  - game-ai
+  - algorithmic-trading
+  - kaggriculture
+  - kaggle
